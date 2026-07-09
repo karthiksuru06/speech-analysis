@@ -1,0 +1,73 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: stt-tts-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - model-data:/app/checkpoints
+      - upload-data:/app/uploads
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MODEL_DIR=/app/checkpoints
+      - UPLOAD_DIR=/app/uploads
+      - DEVICE=cpu
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+    restart: unless-stopped
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8000/api/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: stt-tts-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: stt-tts-redis
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+
+  celery-worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: stt-tts-celery
+    command: celery -A app.services.celery_app:celery_app worker --loglevel=info --concurrency=2
+    volumes:
+      - ./backend:/app
+      - model-data:/app/checkpoints
+      - upload-data:/app/uploads
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MODEL_DIR=/app/checkpoints
+      - UPLOAD_DIR=/app/uploads
+      - DEVICE=cpu
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+    depends_on:
+      - redis
+      - backend
+    restart: unless-stopped
+
+volumes:
+  model-data:
+  upload-data:

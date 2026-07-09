@@ -1,0 +1,166 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║           SPEECH ANALYSIS PROJECT - START HERE              ║
+║                                                              ║
+║     Real-Time Speech-to-Text & Text-to-Speech System        ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+🚀 QUICK START (First Time Setup)
+═══════════════════════════════════════════════════════════════
+
+Step 1: Install Prerequisites
+──────────────────────────────
+  ✓ Python 3.8+  → https://www.python.org/downloads/
+  ✓ Node.js 16+  → https://nodejs.org/
+
+Step 2: Run Installation
+──────────────────────────
+  Double-click: INSTALL.bat
+  (Takes 5-10 minutes, downloads AI models)
+
+Step 3: Start the Application
+──────────────────────────────
+  Double-click: start_all.bat
+
+Step 4: Open Your Browser
+──────────────────────────
+  Go to: http://localhost:5173
+
+
+📚 DETAILED GUIDES
+═══════════════════════════════════════════════════════════════
+
+  QUICKSTART.md        → Beginner-friendly step-by-step guide
+  README.md            → Complete documentation
+  TROUBLESHOOTING.md   → Solutions to common problems
+
+
+🛠️ USEFUL SCRIPTS
+═══════════════════════════════════════════════════════════════
+
+  INSTALL.bat              → Full installation (run once)
+  start_all.bat            → Start both servers
+  start_backend.bat        → Start backend only
+  start_frontend.bat       → Start frontend only
+  check_status.bat         → Check if servers are running
+  diagnose.bat             → System diagnostics
+  fix_common_issues.bat    → Fix installation problems
+  test_installation.bat    → Verify installation
+
+
+✨ FEATURES
+═══════════════════════════════════════════════════════════════
+
+  🎤 Real-Time Transcription
+     Record from microphone and get instant text
+
+  📁 Audio File Upload
+     Convert audio files to text (WAV, MP3, FLAC, OGG)
+
+  🔊 Text-to-Speech
+     Convert text to natural-sounding speech
+     10 different AI voices to choose from
+
+  📄 Document to Audio
+     Convert TXT, PDF, DOCX files to audio
+
+
+🎯 WHAT HAPPENS ON FIRST RUN
+═══════════════════════════════════════════════════════════════
+
+  1. Whisper AI model downloads (~140MB)
+     This happens automatically in background
+
+  2. Backend starts on port 8000
+     AI models load and initialize
+
+  3. Frontend starts on port 5173
+     Web interface becomes available
+
+  First run: 2-5 minutes
+  Next runs: Under 10 seconds!
+
+
+🔧 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+  Problem: Installation fails
+  ────────────────────────────
+  → Run: diagnose.bat
+  → Check: Python and Node.js installed?
+  → Try: fix_common_issues.bat
+
+  Problem: Servers won't start
+  ────────────────────────────
+  → Check: Ports 8000 and 5173 available?
+  → Try: Close other apps using these ports
+  → Run: check_status.bat
+
+  Problem: Microphone not working
+  ───────────────────────────────
+  → Allow microphone access in browser
+  → Use Chrome or Edge for best results
+  → Check Windows microphone permissions
+
+  See TROUBLESHOOTING.md for complete guide
+
+
+💡 TIPS
+═══════════════════════════════════════════════════════════════
+
+  ✓ Use Chrome or Edge browser (best compatibility)
+  ✓ First run downloads models (be patient)
+  ✓ Keep both server windows open while using app
+  ✓ Check logs in server windows for errors
+  ✓ Backend API docs: http://localhost:8000/docs
+
+
+📊 SYSTEM REQUIREMENTS
+═══════════════════════════════════════════════════════════════
+
+  Minimum:
+    • Windows 10/11
+    • 4GB RAM
+    • 2GB free disk space
+    • Internet (for setup only)
+
+  Recommended:
+    • 8GB+ RAM
+    • SSD storage
+    • Modern CPU
+
+
+🌟 TECHNOLOGY STACK
+═══════════════════════════════════════════════════════════════
+
+  Backend:
+    • FastAPI - High-performance Python web framework
+    • PyTorch - Deep learning framework
+    • OpenAI Whisper - Speech recognition AI
+    • Microsoft Edge TTS - Text-to-speech AI
+
+  Frontend:
+    • React + TypeScript - Modern UI
+    • Vite - Lightning fast builds
+    • TailwindCSS - Beautiful styling
+    • Web Audio API - Real-time processing
+
+
+🆘 NEED HELP?
+═══════════════════════════════════════════════════════════════
+
+  1. Read QUICKSTART.md
+  2. Check TROUBLESHOOTING.md
+  3. Run diagnose.bat
+  4. Check server logs in terminal windows
+  5. Look at browser console (Press F12)
+
+
+═══════════════════════════════════════════════════════════════
+
+              Made with ❤️ using Open Source AI
+
+              Ready to start? Run INSTALL.bat
+
+═══════════════════════════════════════════════════════════════

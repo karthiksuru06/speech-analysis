@@ -1,0 +1,756 @@
+{
+  "service": {
+    "engine": "whisper",
+    "overall_wer": 0.0331,
+    "overall_cer": 0.0077,
+    "num_samples": 30,
+    "total_inference_ms": 57282.91,
+    "avg_inference_ms": 1909.43,
+    "per_sample": [
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0081.wav",
+        "reference": "he fixed the broken chair with some glue and nails.",
+        "hypothesis": "he fixed the broken chair with some glue and nails.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 10,
+        "hyp_words": 10,
+        "inference_ms": 4913.67
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0014.wav",
+        "reference": "all that glitters is not gold.",
+        "hypothesis": "all that glitters is not gold.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 6,
+        "hyp_words": 6,
+        "inference_ms": 1632.7
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0003.wav",
+        "reference": "speech synthesis converts text into natural sounding audio.",
+        "hypothesis": "speech synthesis converts text into natural sounding audio.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1741.97
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0094.wav",
+        "reference": "the autumn leaves fell gently to the ground.",
+        "hypothesis": "the autumn leaves fell gently to the ground.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1671.16
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0035.wav",
+        "reference": "ask not what your country can do for you.",
+        "hypothesis": "ask not what your country can do for you.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1939.78
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0031.wav",
+        "reference": "the only thing we have to fear is fear itself.",
+        "hypothesis": "the only thing we have to fear is fear itself.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 10,
+        "hyp_words": 10,
+        "inference_ms": 1846.76
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0028.wav",
+        "reference": "necessity is the mother of invention.",
+        "hypothesis": "necessities the mother of invention.",
+        "wer": 0.3333,
+        "cer": 0.0811,
+        "ref_words": 6,
+        "hyp_words": 5,
+        "inference_ms": 1668.46
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0017.wav",
+        "reference": "practice makes perfect.",
+        "hypothesis": "practice makes perfect.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 3,
+        "hyp_words": 3,
+        "inference_ms": 1633.42
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0116.wav",
+        "reference": "we took a long walk along the sandy beach.",
+        "hypothesis": "we took a long walk along the sandy beach.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1934.44
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0013.wav",
+        "reference": "to be or not to be, that is the question.",
+        "hypothesis": "to be or not to be, that is the question.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 10,
+        "hyp_words": 10,
+        "inference_ms": 1707.15
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0086.wav",
+        "reference": "the library was quiet and peaceful in the afternoon.",
+        "hypothesis": "the library was quiet and peaceful in the afternoon.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1581.12
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0111.wav",
+        "reference": "the restaurant served the best pasta in town.",
+        "hypothesis": "the restaurants serve the best pasta in town.",
+        "wer": 0.25,
+        "cer": 0.0444,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1736.17
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0069.wav",
+        "reference": "he opened the window to let in some fresh air.",
+        "hypothesis": "he opened the window to let in some fresh air.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 10,
+        "hyp_words": 10,
+        "inference_ms": 1983.61
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0011.wav",
+        "reference": "how much wood would a woodchuck chuck?",
+        "hypothesis": "how much wood would a wood chip chuck?",
+        "wer": 0.2857,
+        "cer": 0.1053,
+        "ref_words": 7,
+        "hyp_words": 8,
+        "inference_ms": 2433.28
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0075.wav",
+        "reference": "he studied hard for the exam and passed with honors.",
+        "hypothesis": "he studied hard for the exam and passed with honors.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 10,
+        "hyp_words": 10,
+        "inference_ms": 2834.09
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0054.wav",
+        "reference": "the airplane landed safely at the airport.",
+        "hypothesis": "the airplane landed safely at the airport.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 7,
+        "hyp_words": 7,
+        "inference_ms": 2021.63
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0004.wav",
+        "reference": "deep learning models can generate human like speech.",
+        "hypothesis": "deep learning models can generate human-like speech.",
+        "wer": 0.25,
+        "cer": 0.0192,
+        "ref_words": 8,
+        "hyp_words": 7,
+        "inference_ms": 1780.84
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0117.wav",
+        "reference": "she adjusted the mirror and checked her reflection.",
+        "hypothesis": "she adjusted the mirror and checked her reflection.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1674.27
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0106.wav",
+        "reference": "she folded the laundry and put it away neatly.",
+        "hypothesis": "she folded the laundry and put it away neatly.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1849.1
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0027.wav",
+        "reference": "fortune favors the bold.",
+        "hypothesis": "fortune favors the bold.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 4,
+        "hyp_words": 4,
+        "inference_ms": 1800.92
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0029.wav",
+        "reference": "a picture is worth a thousand words.",
+        "hypothesis": "a picture is worth a thousand words.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 7,
+        "hyp_words": 7,
+        "inference_ms": 1666.16
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0064.wav",
+        "reference": "the sun rose slowly over the distant mountains.",
+        "hypothesis": "the sun rose slowly over the distant mountains.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1606.77
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0077.wav",
+        "reference": "i love spending time with my family on weekends.",
+        "hypothesis": "i love spending time with my family on weekends.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1611.77
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0102.wav",
+        "reference": "she turned the page and continued reading the novel.",
+        "hypothesis": "she turned the page and continued reading the novel.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1545.44
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0071.wav",
+        "reference": "we watched a great movie at the cinema last night.",
+        "hypothesis": "we watched a great movie at the cinema last night.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 10,
+        "hyp_words": 10,
+        "inference_ms": 1893.43
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0025.wav",
+        "reference": "when in rome do as the romans do.",
+        "hypothesis": "when in rome do as the romans do.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1724.85
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0091.wav",
+        "reference": "she wrote a letter to her best friend.",
+        "hypothesis": "she wrote a letter to her best friend.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1714.54
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0083.wav",
+        "reference": "we planted several trees in the backyard this spring.",
+        "hypothesis": "we planted several trees in the backyard this spring.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 9,
+        "hyp_words": 9,
+        "inference_ms": 1658.33
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0089.wav",
+        "reference": "we enjoyed a relaxing day at the beach.",
+        "hypothesis": "we enjoyed a relaxing day at the beach.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 8,
+        "hyp_words": 8,
+        "inference_ms": 1773.23
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0107.wav",
+        "reference": "the garden was full of colorful butterflies.",
+        "hypothesis": "the garden was full of colorful butterflies.",
+        "wer": 0.0,
+        "cer": 0.0,
+        "ref_words": 7,
+        "hyp_words": 7,
+        "inference_ms": 1703.86
+      }
+    ],
+    "decoding": "service (whisper)"
+  },
+  "custom_model": {
+    "overall_wer": 1.0,
+    "overall_cer": 0.9777,
+    "num_samples": 30,
+    "total_inference_ms": 12844.16,
+    "avg_inference_ms": 428.14,
+    "per_sample": [
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0081.wav",
+        "reference": "he fixed the broken chair with some glue and nails.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9804,
+        "ref_words": 10,
+        "hyp_words": 1,
+        "inference_ms": 586.58
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0014.wav",
+        "reference": "all that glitters is not gold.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9667,
+        "ref_words": 6,
+        "hyp_words": 1,
+        "inference_ms": 301.71
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0003.wav",
+        "reference": "speech synthesis converts text into natural sounding audio.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9831,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 740.54
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0094.wav",
+        "reference": "the autumn leaves fell gently to the ground.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9773,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 480.49
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0035.wav",
+        "reference": "ask not what your country can do for you.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9756,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 395.96
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0031.wav",
+        "reference": "the only thing we have to fear is fear itself.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9783,
+        "ref_words": 10,
+        "hyp_words": 1,
+        "inference_ms": 497.27
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0028.wav",
+        "reference": "necessity is the mother of invention.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.973,
+        "ref_words": 6,
+        "hyp_words": 1,
+        "inference_ms": 387.88
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0017.wav",
+        "reference": "practice makes perfect.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9565,
+        "ref_words": 3,
+        "hyp_words": 1,
+        "inference_ms": 277.08
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0116.wav",
+        "reference": "we took a long walk along the sandy beach.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9762,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 449.96
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0013.wav",
+        "reference": "to be or not to be, that is the question.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9756,
+        "ref_words": 10,
+        "hyp_words": 1,
+        "inference_ms": 401.13
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0086.wav",
+        "reference": "the library was quiet and peaceful in the afternoon.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9808,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 550.97
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0111.wav",
+        "reference": "the restaurant served the best pasta in town.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9778,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 473.96
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0069.wav",
+        "reference": "he opened the window to let in some fresh air.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9783,
+        "ref_words": 10,
+        "hyp_words": 1,
+        "inference_ms": 444.72
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0011.wav",
+        "reference": "how much wood would a woodchuck chuck?",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 1.0,
+        "ref_words": 7,
+        "hyp_words": 1,
+        "inference_ms": 308.68
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0075.wav",
+        "reference": "he studied hard for the exam and passed with honors.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9808,
+        "ref_words": 10,
+        "hyp_words": 1,
+        "inference_ms": 435.15
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0054.wav",
+        "reference": "the airplane landed safely at the airport.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9762,
+        "ref_words": 7,
+        "hyp_words": 1,
+        "inference_ms": 386.16
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0004.wav",
+        "reference": "deep learning models can generate human like speech.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9808,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 425.9
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0117.wav",
+        "reference": "she adjusted the mirror and checked her reflection.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9804,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 390.38
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0106.wav",
+        "reference": "she folded the laundry and put it away neatly.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9783,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 403.8
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0027.wav",
+        "reference": "fortune favors the bold.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9583,
+        "ref_words": 4,
+        "hyp_words": 1,
+        "inference_ms": 220.8
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0029.wav",
+        "reference": "a picture is worth a thousand words.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9722,
+        "ref_words": 7,
+        "hyp_words": 1,
+        "inference_ms": 351.38
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0064.wav",
+        "reference": "the sun rose slowly over the distant mountains.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9787,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 406.19
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0077.wav",
+        "reference": "i love spending time with my family on weekends.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9792,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 450.25
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0102.wav",
+        "reference": "she turned the page and continued reading the novel.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9808,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 486.6
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0071.wav",
+        "reference": "we watched a great movie at the cinema last night.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.98,
+        "ref_words": 10,
+        "hyp_words": 1,
+        "inference_ms": 508.99
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0025.wav",
+        "reference": "when in rome do as the romans do.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9697,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 349.73
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0091.wav",
+        "reference": "she wrote a letter to her best friend.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9737,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 303.85
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0083.wav",
+        "reference": "we planted several trees in the backyard this spring.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9811,
+        "ref_words": 9,
+        "hyp_words": 1,
+        "inference_ms": 474.32
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0089.wav",
+        "reference": "we enjoyed a relaxing day at the beach.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9744,
+        "ref_words": 8,
+        "hyp_words": 1,
+        "inference_ms": 488.94
+      },
+      {
+        "id": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0107.wav",
+        "reference": "the garden was full of colorful butterflies.",
+        "hypothesis": ".",
+        "wer": 1.0,
+        "cer": 0.9773,
+        "ref_words": 7,
+        "hyp_words": 1,
+        "inference_ms": 464.8
+      }
+    ],
+    "error_analysis": {
+      "substitutions": 30,
+      "insertions": 0,
+      "deletions": 212,
+      "total_errors": 242,
+      "substitution_rate": 0.124,
+      "insertion_rate": 0.0,
+      "deletion_rate": 0.876,
+      "top_confusions": [
+        [
+          [
+            "beach.",
+            "."
+          ],
+          2
+        ],
+        [
+          [
+            "nails.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "gold.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "audio.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "ground.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "you.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "itself.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "invention.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "perfect.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "question.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "afternoon.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "town.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "air.",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "chuck?",
+            "."
+          ],
+          1
+        ],
+        [
+          [
+            "honors.",
+            "."
+          ],
+          1
+        ]
+      ],
+      "errors_by_utterance_length": {
+        "long (9-15)": {
+          "count": 13,
+          "total_wer": 13.0,
+          "avg_wer": 1.0
+        },
+        "medium (4-8)": {
+          "count": 16,
+          "total_wer": 16.0,
+          "avg_wer": 1.0
+        },
+        "short (1-3)": {
+          "count": 1,
+          "total_wer": 1.0,
+          "avg_wer": 1.0
+        }
+      }
+    },
+    "decoding": "greedy"
+  }
+}

@@ -1,0 +1,120 @@
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0000.wav", "text": "hello, how are you today?", "duration": 2.52}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0001.wav", "text": "the quick brown fox jumps over the lazy dog.", "duration": 3.72}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0002.wav", "text": "good morning, welcome to our presentation.", "duration": 3.264}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0003.wav", "text": "speech synthesis converts text into natural sounding audio.", "duration": 4.584}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0004.wav", "text": "deep learning models can generate human like speech.", "duration": 3.864}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0005.wav", "text": "this is a test of the text to speech system.", "duration": 3.384}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0006.wav", "text": "the weather is beautiful outside.", "duration": 2.808}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0007.wav", "text": "python is a versatile programming language.", "duration": 3.384}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0008.wav", "text": "thank you for listening to this demonstration.", "duration": 3.216}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0009.wav", "text": "attention mechanisms help the model focus on relevant input.", "duration": 4.536}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0010.wav", "text": "she sells seashells by the seashore.", "duration": 2.952}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0011.wav", "text": "how much wood would a woodchuck chuck?", "duration": 2.736}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0012.wav", "text": "the rain in spain stays mainly in the plain.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0013.wav", "text": "to be or not to be, that is the question.", "duration": 3.264}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0014.wav", "text": "all that glitters is not gold.", "duration": 2.616}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0015.wav", "text": "a journey of a thousand miles begins with a single step.", "duration": 4.152}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0016.wav", "text": "knowledge is power.", "duration": 2.088}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0017.wav", "text": "practice makes perfect.", "duration": 2.424}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0018.wav", "text": "time flies when you are having fun.", "duration": 2.904}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0019.wav", "text": "every cloud has a silver lining.", "duration": 2.76}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0020.wav", "text": "actions speak louder than words.", "duration": 2.904}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0021.wav", "text": "better late than never.", "duration": 2.232}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0022.wav", "text": "the early bird catches the worm.", "duration": 2.76}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0023.wav", "text": "where there is a will there is a way.", "duration": 2.592}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0024.wav", "text": "two wrongs do not make a right.", "duration": 2.832}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0025.wav", "text": "when in rome do as the romans do.", "duration": 2.904}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0026.wav", "text": "the pen is mightier than the sword.", "duration": 2.784}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0027.wav", "text": "fortune favors the bold.", "duration": 2.52}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0028.wav", "text": "necessity is the mother of invention.", "duration": 3.0}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0029.wav", "text": "a picture is worth a thousand words.", "duration": 3.096}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0030.wav", "text": "it was the best of times, it was the worst of times.", "duration": 3.912}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0031.wav", "text": "the only thing we have to fear is fear itself.", "duration": 3.456}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0032.wav", "text": "i think, therefore i am.", "duration": 2.616}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0033.wav", "text": "that which does not kill us makes us stronger.", "duration": 3.456}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0034.wav", "text": "in the beginning was the word.", "duration": 2.376}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0035.wav", "text": "ask not what your country can do for you.", "duration": 3.024}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0036.wav", "text": "one small step for man, one giant leap for mankind.", "duration": 4.416}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0037.wav", "text": "i have a dream that one day this nation will rise up.", "duration": 3.648}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0038.wav", "text": "the cat sat on the mat and looked around the room.", "duration": 3.504}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0039.wav", "text": "please open the door and come inside the house.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0040.wav", "text": "i would like to order a cup of coffee please.", "duration": 3.264}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0041.wav", "text": "the book was very interesting and i read it twice.", "duration": 3.744}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0042.wav", "text": "she walked through the park on a sunny afternoon.", "duration": 3.312}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0043.wav", "text": "he drove the car to the store to buy some groceries.", "duration": 3.624}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0044.wav", "text": "the children played in the garden until sunset.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0045.wav", "text": "we should meet at the restaurant at seven o clock.", "duration": 3.288}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0046.wav", "text": "the train arrives at the station every morning.", "duration": 3.288}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0047.wav", "text": "they decided to go on a vacation to the mountains.", "duration": 3.552}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0048.wav", "text": "the music was playing softly in the background.", "duration": 3.384}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0049.wav", "text": "can you help me find my way to the nearest hospital?", "duration": 3.48}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0050.wav", "text": "the teacher explained the lesson to the students.", "duration": 3.312}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0051.wav", "text": "i need to finish this project by next friday.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0052.wav", "text": "the flowers in the garden are blooming beautifully.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0053.wav", "text": "he picked up the phone and called his mother.", "duration": 3.0}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0054.wav", "text": "the airplane landed safely at the airport.", "duration": 3.432}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0055.wav", "text": "she put on her coat and went outside into the cold.", "duration": 3.696}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0056.wav", "text": "the river flows gently through the green valley.", "duration": 3.336}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0057.wav", "text": "we ate dinner at a wonderful italian restaurant.", "duration": 3.6}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0058.wav", "text": "the stars were shining brightly in the night sky.", "duration": 3.504}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0059.wav", "text": "he ran as fast as he could to catch the bus.", "duration": 3.432}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0060.wav", "text": "the old man sat on the bench reading his newspaper.", "duration": 3.648}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0061.wav", "text": "she smiled warmly and welcomed everyone to the party.", "duration": 3.864}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0062.wav", "text": "the dog barked loudly when the stranger approached.", "duration": 3.624}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0063.wav", "text": "i enjoy listening to classical music in the evening.", "duration": 3.72}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0064.wav", "text": "the sun rose slowly over the distant mountains.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0065.wav", "text": "they built a beautiful house near the lake.", "duration": 3.096}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0066.wav", "text": "the wind was blowing strongly from the north.", "duration": 3.288}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0067.wav", "text": "she carefully wrapped the gift in colorful paper.", "duration": 3.696}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0068.wav", "text": "the baby laughed happily when she saw her mother.", "duration": 3.432}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0069.wav", "text": "he opened the window to let in some fresh air.", "duration": 3.432}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0070.wav", "text": "the doctor advised her to take the medicine twice daily.", "duration": 3.96}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0071.wav", "text": "we watched a great movie at the cinema last night.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0072.wav", "text": "the road was long and winding through the forest.", "duration": 3.312}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0073.wav", "text": "she placed the flowers carefully in the glass vase.", "duration": 3.72}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0074.wav", "text": "the clock on the wall struck twelve at midnight.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0075.wav", "text": "he studied hard for the exam and passed with honors.", "duration": 3.696}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0076.wav", "text": "the birds sang cheerfully in the trees every morning.", "duration": 3.72}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0077.wav", "text": "i love spending time with my family on weekends.", "duration": 3.744}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0078.wav", "text": "the snow covered the entire city overnight.", "duration": 3.384}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0079.wav", "text": "she danced gracefully across the stage.", "duration": 3.192}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0080.wav", "text": "the market was crowded with people buying fresh produce.", "duration": 3.984}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0081.wav", "text": "he fixed the broken chair with some glue and nails.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0082.wav", "text": "the sunset painted the sky in shades of orange and pink.", "duration": 4.056}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0083.wav", "text": "we planted several trees in the backyard this spring.", "duration": 3.792}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0084.wav", "text": "the professor gave an inspiring lecture on physics.", "duration": 3.816}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0085.wav", "text": "she poured a glass of water and drank it slowly.", "duration": 3.6}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0086.wav", "text": "the library was quiet and peaceful in the afternoon.", "duration": 3.816}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0087.wav", "text": "he tied his shoes and walked out the front door.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0088.wav", "text": "the cake was decorated with chocolate and strawberries.", "duration": 3.768}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0089.wav", "text": "we enjoyed a relaxing day at the beach.", "duration": 3.12}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0090.wav", "text": "the computer screen flickered and then turned off.", "duration": 3.504}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0091.wav", "text": "she wrote a letter to her best friend.", "duration": 2.928}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0092.wav", "text": "the mountain trail was steep but the view was worth it.", "duration": 3.648}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0093.wav", "text": "he washed the dishes after dinner every night.", "duration": 3.456}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0094.wav", "text": "the autumn leaves fell gently to the ground.", "duration": 3.288}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0095.wav", "text": "i am learning to play the guitar this year.", "duration": 3.048}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0096.wav", "text": "the fire crackled warmly in the fireplace.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0097.wav", "text": "she picked up her bag and headed for the door.", "duration": 3.216}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0098.wav", "text": "the city lights sparkled in the distance.", "duration": 3.168}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0099.wav", "text": "he whispered softly so no one else could hear.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0100.wav", "text": "we arrived just in time for the show to begin.", "duration": 3.432}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0101.wav", "text": "the waves crashed against the rocky shore.", "duration": 3.264}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0102.wav", "text": "she turned the page and continued reading the novel.", "duration": 3.6}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0103.wav", "text": "the bus stopped at every corner along the route.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0104.wav", "text": "he painted a beautiful landscape on the canvas.", "duration": 3.6}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0105.wav", "text": "the meeting was scheduled for three in the afternoon.", "duration": 3.552}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0106.wav", "text": "she folded the laundry and put it away neatly.", "duration": 3.48}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0107.wav", "text": "the garden was full of colorful butterflies.", "duration": 3.408}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0108.wav", "text": "i walked through the forest and enjoyed the silence.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0109.wav", "text": "the bridge stretched across the wide river below.", "duration": 3.552}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0110.wav", "text": "he counted the money carefully before making a deposit.", "duration": 3.984}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0111.wav", "text": "the restaurant served the best pasta in town.", "duration": 3.504}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0112.wav", "text": "she closed her eyes and listened to the rain.", "duration": 3.24}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0113.wav", "text": "the stadium was packed with cheering fans.", "duration": 3.312}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0114.wav", "text": "he locked the door behind him as he left the house.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0115.wav", "text": "the sky turned dark as the storm clouds gathered.", "duration": 3.696}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0116.wav", "text": "we took a long walk along the sandy beach.", "duration": 3.336}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0117.wav", "text": "she adjusted the mirror and checked her reflection.", "duration": 3.528}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0118.wav", "text": "the farmer harvested wheat from his golden fields.", "duration": 3.696}
+{"audio_path": "C:\\Users\\karth\\OneDrive\\Desktop\\speech analysis project\\backend\\data\\wavs\\TRAIN_0119.wav", "text": "he stirred the soup gently on the stove.", "duration": 3.048}

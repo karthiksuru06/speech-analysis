@@ -1,0 +1,174 @@
+{
+  "stt_latency": {
+    "1s": {
+      "mean_ms": 28.39,
+      "std_ms": 3.27,
+      "min_ms": 21.7,
+      "max_ms": 35.75,
+      "p50_ms": 28.05,
+      "p95_ms": 32.47,
+      "p99_ms": 34.8,
+      "rtf": 0.0284
+    },
+    "3s": {
+      "mean_ms": 66.57,
+      "std_ms": 5.0,
+      "min_ms": 58.04,
+      "max_ms": 77.38,
+      "p50_ms": 66.38,
+      "p95_ms": 75.68,
+      "p99_ms": 77.01,
+      "rtf": 0.0222
+    },
+    "5s": {
+      "mean_ms": 128.38,
+      "std_ms": 7.3,
+      "min_ms": 111.99,
+      "max_ms": 144.86,
+      "p50_ms": 128.57,
+      "p95_ms": 137.72,
+      "p99_ms": 142.8,
+      "rtf": 0.0257
+    },
+    "10s": {
+      "mean_ms": 206.24,
+      "std_ms": 20.51,
+      "min_ms": 185.73,
+      "max_ms": 265.86,
+      "p50_ms": 201.44,
+      "p95_ms": 261.73,
+      "p99_ms": 264.66,
+      "rtf": 0.0206
+    }
+  },
+  "tts_latency": {
+    "short": {
+      "text_length": 11,
+      "seq_length": 11,
+      "mean_ms": 21.01,
+      "std_ms": 2.47,
+      "min_ms": 17.77,
+      "max_ms": 25.0,
+      "p95_ms": 24.36,
+      "avg_mel_frames": 1.0,
+      "avg_audio_duration_sec": 0.016,
+      "rtf": 1.3131
+    },
+    "medium": {
+      "text_length": 58,
+      "seq_length": 58,
+      "mean_ms": 28.82,
+      "std_ms": 2.86,
+      "min_ms": 24.37,
+      "max_ms": 34.27,
+      "p95_ms": 33.21,
+      "avg_mel_frames": 1.0,
+      "avg_audio_duration_sec": 0.016,
+      "rtf": 1.8016
+    },
+    "long": {
+      "text_length": 132,
+      "seq_length": 132,
+      "mean_ms": 46.44,
+      "std_ms": 3.78,
+      "min_ms": 41.66,
+      "max_ms": 53.43,
+      "p95_ms": 53.18,
+      "avg_mel_frames": 1.0,
+      "avg_audio_duration_sec": 0.016,
+      "rtf": 2.9026
+    }
+  },
+  "vocoder_latency": {
+    "50_frames": {
+      "mean_ms": 216.0,
+      "std_ms": 32.48,
+      "p95_ms": 275.5,
+      "audio_duration_sec": 0.8,
+      "rtf": 0.27
+    },
+    "100_frames": {
+      "mean_ms": 602.89,
+      "std_ms": 81.71,
+      "p95_ms": 696.86,
+      "audio_duration_sec": 1.6,
+      "rtf": 0.3768
+    },
+    "200_frames": {
+      "mean_ms": 1296.06,
+      "std_ms": 57.28,
+      "p95_ms": 1378.72,
+      "audio_duration_sec": 3.2,
+      "rtf": 0.405
+    },
+    "400_frames": {
+      "mean_ms": 2880.39,
+      "std_ms": 155.05,
+      "p95_ms": 3121.53,
+      "audio_duration_sec": 6.4,
+      "rtf": 0.4501
+    }
+  },
+  "stt_throughput": {
+    "batch_1": {
+      "batch_size": 1,
+      "total_samples": 10,
+      "total_time_sec": 0.653,
+      "samples_per_sec": 15.3,
+      "audio_seconds_per_sec": 45.91
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "total_samples": 20,
+      "total_time_sec": 0.611,
+      "samples_per_sec": 32.72,
+      "audio_seconds_per_sec": 98.15
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "total_samples": 40,
+      "total_time_sec": 0.74,
+      "samples_per_sec": 54.05,
+      "audio_seconds_per_sec": 162.15
+    }
+  },
+  "tts_throughput": {
+    "num_requests": 10,
+    "total_time_sec": 0.288,
+    "requests_per_sec": 34.78,
+    "avg_latency_ms": 28.75,
+    "p95_latency_ms": 30.1,
+    "text_length": 63
+  },
+  "gpu_vs_cpu": {
+    "CPU": {
+      "stt_3s_mean_ms": 77.47,
+      "stt_3s_p95_ms": 90.92,
+      "stt_rtf": 0.0258,
+      "tts_medium_mean_ms": 5984.63,
+      "tts_medium_p95_ms": 6184.72,
+      "tts_rtf": 0.374
+    }
+  },
+  "memory": {
+    "stt": {
+      "total_parameters": 23342559,
+      "parameters_mb": 89.04,
+      "model_memory_mb": 0.09,
+      "inference_peak_mb": 0.09
+    },
+    "tts": {
+      "total_parameters": 25456961,
+      "parameters_mb": 97.11,
+      "model_memory_mb": 0.16,
+      "inference_peak_mb": 0.46
+    },
+    "total": {
+      "total_parameters": 48799520,
+      "total_parameters_mb": 186.15,
+      "device": "cpu",
+      "cuda_available": false,
+      "cuda_device": "N/A"
+    }
+  }
+}

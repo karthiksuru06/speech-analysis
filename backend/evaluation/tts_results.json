@@ -1,0 +1,547 @@
+{
+  "service": {
+    "engine": "edge-tts",
+    "num_samples": 5,
+    "quality_pass_rate": 1.0,
+    "mean_mcd": 0.405,
+    "total_inference_ms": 9685.08,
+    "avg_inference_ms": 1937.02,
+    "per_sample": [
+      {
+        "id": "tts_000",
+        "text": "Hello, how are you today?",
+        "duration_sec": 2.52,
+        "rms": 0.137215,
+        "peak": 1.0,
+        "non_silent": true,
+        "no_clipping": "True",
+        "mcd": 0.315,
+        "inference_ms": 4895.3
+      },
+      {
+        "id": "tts_001",
+        "text": "The quick brown fox jumps over the lazy dog.",
+        "duration_sec": 3.72,
+        "rms": 0.134001,
+        "peak": 1.0,
+        "non_silent": true,
+        "no_clipping": "True",
+        "mcd": 0.386,
+        "inference_ms": 1176.91
+      },
+      {
+        "id": "tts_002",
+        "text": "Speech synthesis converts text into natural sounding audio.",
+        "duration_sec": 4.584,
+        "rms": 0.124933,
+        "peak": 1.0,
+        "non_silent": true,
+        "no_clipping": "True",
+        "mcd": 0.452,
+        "inference_ms": 1121.4
+      },
+      {
+        "id": "tts_003",
+        "text": "Deep learning models can generate human like speech.",
+        "duration_sec": 3.864,
+        "rms": 0.151621,
+        "peak": 1.0,
+        "non_silent": true,
+        "no_clipping": "True",
+        "mcd": 0.435,
+        "inference_ms": 1298.54
+      },
+      {
+        "id": "tts_004",
+        "text": "This is a test of the text to speech system.",
+        "duration_sec": 3.384,
+        "rms": 0.100859,
+        "peak": 1.0,
+        "non_silent": true,
+        "no_clipping": "True",
+        "mcd": 0.438,
+        "inference_ms": 1192.94
+      }
+    ]
+  },
+  "custom_model": {
+    "mcd": {
+      "mean_mcd": 1180.431,
+      "std_mcd": 53.628,
+      "min_mcd": 1080.941,
+      "max_mcd": 1301.701,
+      "num_evaluated": 10,
+      "per_sample": [
+        {
+          "id": "tts_000",
+          "text": "Hello, how are you today?",
+          "mcd": 1301.701,
+          "ref_mel_frames": 158,
+          "synth_mel_frames": 1000,
+          "length_ratio": 6.329
+        },
+        {
+          "id": "tts_001",
+          "text": "The quick brown fox jumps over the lazy dog.",
+          "mcd": 1181.464,
+          "ref_mel_frames": 233,
+          "synth_mel_frames": 1000,
+          "length_ratio": 4.292
+        },
+        {
+          "id": "tts_002",
+          "text": "Speech synthesis converts text into natural sounding audio.",
+          "mcd": 1136.968,
+          "ref_mel_frames": 287,
+          "synth_mel_frames": 1000,
+          "length_ratio": 3.484
+        },
+        {
+          "id": "tts_003",
+          "text": "Deep learning models can generate human like speech.",
+          "mcd": 1183.389,
+          "ref_mel_frames": 242,
+          "synth_mel_frames": 1000,
+          "length_ratio": 4.132
+        },
+        {
+          "id": "tts_004",
+          "text": "This is a test of the text to speech system.",
+          "mcd": 1149.803,
+          "ref_mel_frames": 212,
+          "synth_mel_frames": 1000,
+          "length_ratio": 4.717
+        },
+        {
+          "id": "tts_005",
+          "text": "Good morning, welcome to our presentation.",
+          "mcd": 1178.23,
+          "ref_mel_frames": 205,
+          "synth_mel_frames": 1000,
+          "length_ratio": 4.878
+        },
+        {
+          "id": "tts_006",
+          "text": "Attention mechanisms help the model focus on relevant input.",
+          "mcd": 1080.941,
+          "ref_mel_frames": 284,
+          "synth_mel_frames": 1000,
+          "length_ratio": 3.521
+        },
+        {
+          "id": "tts_007",
+          "text": "The weather is beautiful outside.",
+          "mcd": 1213.118,
+          "ref_mel_frames": 176,
+          "synth_mel_frames": 1000,
+          "length_ratio": 5.682
+        },
+        {
+          "id": "tts_008",
+          "text": "Python is a versatile programming language.",
+          "mcd": 1182.805,
+          "ref_mel_frames": 212,
+          "synth_mel_frames": 1000,
+          "length_ratio": 4.717
+        },
+        {
+          "id": "tts_009",
+          "text": "Thank you for listening to this demonstration.",
+          "mcd": 1195.892,
+          "ref_mel_frames": 202,
+          "synth_mel_frames": 1000,
+          "length_ratio": 4.95
+        }
+      ]
+    },
+    "alignments": [
+      {
+        "diagonal_score": 0.7588,
+        "monotonicity": 0.975,
+        "avg_entropy": "3.0477",
+        "coverage": 0.2,
+        "repeat_ratio": 0.9419,
+        "skip_count": 0,
+        "quality_score": 0.5601,
+        "grade": "FAIR",
+        "text": "Hello, how are you today?",
+        "text_length": 25,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.737,
+        "monotonicity": 0.957,
+        "avg_entropy": "3.6039",
+        "coverage": 0.0,
+        "repeat_ratio": 0.9129,
+        "skip_count": 0,
+        "quality_score": 0.5082,
+        "grade": "FAIR",
+        "text": "The quick brown fox jumps over the lazy dog.",
+        "text_length": 44,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.7544,
+        "monotonicity": 0.9049,
+        "avg_entropy": "3.8912",
+        "coverage": 0.0,
+        "repeat_ratio": 0.8098,
+        "skip_count": 0,
+        "quality_score": 0.4978,
+        "grade": "POOR",
+        "text": "Speech synthesis converts text into natural sounding audio.",
+        "text_length": 59,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.6599,
+        "monotonicity": 0.987,
+        "avg_entropy": "3.7695",
+        "coverage": 0.0,
+        "repeat_ratio": 0.973,
+        "skip_count": 13,
+        "quality_score": 0.4941,
+        "grade": "POOR",
+        "text": "Deep learning models can generate human like speech.",
+        "text_length": 52,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.6722,
+        "monotonicity": 0.9319,
+        "avg_entropy": "3.4765",
+        "coverage": 0.0,
+        "repeat_ratio": 0.8619,
+        "skip_count": 0,
+        "quality_score": 0.4812,
+        "grade": "POOR",
+        "text": "This is a test of the text to speech system.",
+        "text_length": 44,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.6581,
+        "monotonicity": 0.9409,
+        "avg_entropy": "3.5199",
+        "coverage": 0.0,
+        "repeat_ratio": 0.8819,
+        "skip_count": 0,
+        "quality_score": 0.4797,
+        "grade": "POOR",
+        "text": "Good morning, welcome to our presentation.",
+        "text_length": 42,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.6456,
+        "monotonicity": 0.8639,
+        "avg_entropy": "3.9829",
+        "coverage": 0.0,
+        "repeat_ratio": 0.7267,
+        "skip_count": 122,
+        "quality_score": 0.4528,
+        "grade": "POOR",
+        "text": "Attention mechanisms help the model focus on relevant input.",
+        "text_length": 60,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.7478,
+        "monotonicity": 0.958,
+        "avg_entropy": "3.2286",
+        "coverage": 0.0,
+        "repeat_ratio": 0.9079,
+        "skip_count": 0,
+        "quality_score": 0.5117,
+        "grade": "FAIR",
+        "text": "The weather is beautiful outside.",
+        "text_length": 33,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.7338,
+        "monotonicity": 0.8749,
+        "avg_entropy": "3.5285",
+        "coverage": 0.0,
+        "repeat_ratio": 0.7578,
+        "skip_count": 23,
+        "quality_score": 0.4826,
+        "grade": "POOR",
+        "text": "Python is a versatile programming language.",
+        "text_length": 43,
+        "mel_frames": 1000
+      },
+      {
+        "diagonal_score": 0.7213,
+        "monotonicity": 0.983,
+        "avg_entropy": "3.6979",
+        "coverage": 0.0,
+        "repeat_ratio": 0.965,
+        "skip_count": 0,
+        "quality_score": 0.5113,
+        "grade": "FAIR",
+        "text": "Thank you for listening to this demonstration.",
+        "text_length": 46,
+        "mel_frames": 1000
+      }
+    ],
+    "quality_checks": [
+      {
+        "text": "Hello, how are you today?",
+        "speaker_id": 0,
+        "all_pass": false,
+        "pass_count": 5,
+        "total_checks": 7,
+        "checklist": {
+          "non_silent": {
+            "pass": "True",
+            "value": 0.221334,
+            "threshold": 0.001,
+            "description": "Audio RMS energy above silence threshold"
+          },
+          "no_clipping": {
+            "pass": "True",
+            "value": 8e-06,
+            "threshold": 0.01,
+            "description": "Less than 1% of samples at clipping level"
+          },
+          "reasonable_duration": {
+            "pass": false,
+            "value": 15.984,
+            "expected": 2.0,
+            "ratio": 7.992,
+            "description": "Duration within 0.3x to 5x of expected"
+          },
+          "mel_diversity": {
+            "pass": "True",
+            "std": 13.9422,
+            "range": 67.24,
+            "description": "Mel spectrogram has sufficient variance (not flat)"
+          },
+          "attention_quality": {
+            "pass": "True",
+            "score": 0.5626,
+            "grade": "FAIR",
+            "description": "Attention alignment is at least FAIR quality"
+          },
+          "stop_token": {
+            "pass": "False",
+            "final_prob": 0.0015,
+            "description": "Stop token probability rises at end of generation"
+          },
+          "no_dc_offset": {
+            "pass": "True",
+            "value": 8.7e-05,
+            "threshold": 0.05,
+            "description": "Audio mean (DC offset) near zero"
+          }
+        }
+      },
+      {
+        "text": "The quick brown fox jumps over the lazy dog.",
+        "speaker_id": 0,
+        "all_pass": false,
+        "pass_count": 6,
+        "total_checks": 7,
+        "checklist": {
+          "non_silent": {
+            "pass": "True",
+            "value": 0.219962,
+            "threshold": 0.001,
+            "description": "Audio RMS energy above silence threshold"
+          },
+          "no_clipping": {
+            "pass": "True",
+            "value": 4e-06,
+            "threshold": 0.01,
+            "description": "Less than 1% of samples at clipping level"
+          },
+          "reasonable_duration": {
+            "pass": true,
+            "value": 15.984,
+            "expected": 3.6,
+            "ratio": 4.44,
+            "description": "Duration within 0.3x to 5x of expected"
+          },
+          "mel_diversity": {
+            "pass": "True",
+            "std": 13.936,
+            "range": 66.2313,
+            "description": "Mel spectrogram has sufficient variance (not flat)"
+          },
+          "attention_quality": {
+            "pass": "True",
+            "score": 0.5039,
+            "grade": "FAIR",
+            "description": "Attention alignment is at least FAIR quality"
+          },
+          "stop_token": {
+            "pass": "False",
+            "final_prob": 0.003,
+            "description": "Stop token probability rises at end of generation"
+          },
+          "no_dc_offset": {
+            "pass": "True",
+            "value": 0.000491,
+            "threshold": 0.05,
+            "description": "Audio mean (DC offset) near zero"
+          }
+        }
+      },
+      {
+        "text": "Speech synthesis converts text into natural sounding audio.",
+        "speaker_id": 0,
+        "all_pass": false,
+        "pass_count": 6,
+        "total_checks": 7,
+        "checklist": {
+          "non_silent": {
+            "pass": "True",
+            "value": 0.196675,
+            "threshold": 0.001,
+            "description": "Audio RMS energy above silence threshold"
+          },
+          "no_clipping": {
+            "pass": "True",
+            "value": 4e-06,
+            "threshold": 0.01,
+            "description": "Less than 1% of samples at clipping level"
+          },
+          "reasonable_duration": {
+            "pass": true,
+            "value": 15.984,
+            "expected": 3.2,
+            "ratio": 4.995,
+            "description": "Duration within 0.3x to 5x of expected"
+          },
+          "mel_diversity": {
+            "pass": "True",
+            "std": 13.6675,
+            "range": 67.0262,
+            "description": "Mel spectrogram has sufficient variance (not flat)"
+          },
+          "attention_quality": {
+            "pass": "True",
+            "score": 0.4984,
+            "grade": "POOR",
+            "description": "Attention alignment is at least FAIR quality"
+          },
+          "stop_token": {
+            "pass": "False",
+            "final_prob": 0.007,
+            "description": "Stop token probability rises at end of generation"
+          },
+          "no_dc_offset": {
+            "pass": "True",
+            "value": 9.4e-05,
+            "threshold": 0.05,
+            "description": "Audio mean (DC offset) near zero"
+          }
+        }
+      },
+      {
+        "text": "Deep learning models can generate human like speech.",
+        "speaker_id": 0,
+        "all_pass": false,
+        "pass_count": 6,
+        "total_checks": 7,
+        "checklist": {
+          "non_silent": {
+            "pass": "True",
+            "value": 0.208658,
+            "threshold": 0.001,
+            "description": "Audio RMS energy above silence threshold"
+          },
+          "no_clipping": {
+            "pass": "True",
+            "value": 4e-06,
+            "threshold": 0.01,
+            "description": "Less than 1% of samples at clipping level"
+          },
+          "reasonable_duration": {
+            "pass": true,
+            "value": 15.984,
+            "expected": 3.2,
+            "ratio": 4.995,
+            "description": "Duration within 0.3x to 5x of expected"
+          },
+          "mel_diversity": {
+            "pass": "True",
+            "std": 14.4218,
+            "range": 66.4946,
+            "description": "Mel spectrogram has sufficient variance (not flat)"
+          },
+          "attention_quality": {
+            "pass": "True",
+            "score": 0.4904,
+            "grade": "POOR",
+            "description": "Attention alignment is at least FAIR quality"
+          },
+          "stop_token": {
+            "pass": "False",
+            "final_prob": 0.002,
+            "description": "Stop token probability rises at end of generation"
+          },
+          "no_dc_offset": {
+            "pass": "True",
+            "value": 7.1e-05,
+            "threshold": 0.05,
+            "description": "Audio mean (DC offset) near zero"
+          }
+        }
+      },
+      {
+        "text": "This is a test of the text to speech system.",
+        "speaker_id": 0,
+        "all_pass": false,
+        "pass_count": 6,
+        "total_checks": 7,
+        "checklist": {
+          "non_silent": {
+            "pass": "True",
+            "value": 0.194547,
+            "threshold": 0.001,
+            "description": "Audio RMS energy above silence threshold"
+          },
+          "no_clipping": {
+            "pass": "True",
+            "value": 4e-06,
+            "threshold": 0.01,
+            "description": "Less than 1% of samples at clipping level"
+          },
+          "reasonable_duration": {
+            "pass": true,
+            "value": 15.984,
+            "expected": 4.0,
+            "ratio": 3.996,
+            "description": "Duration within 0.3x to 5x of expected"
+          },
+          "mel_diversity": {
+            "pass": "True",
+            "std": 14.0087,
+            "range": 66.4295,
+            "description": "Mel spectrogram has sufficient variance (not flat)"
+          },
+          "attention_quality": {
+            "pass": "True",
+            "score": 0.48,
+            "grade": "POOR",
+            "description": "Attention alignment is at least FAIR quality"
+          },
+          "stop_token": {
+            "pass": "False",
+            "final_prob": 0.0009,
+            "description": "Stop token probability rises at end of generation"
+          },
+          "no_dc_offset": {
+            "pass": "True",
+            "value": 0.000419,
+            "threshold": 0.05,
+            "description": "Audio mean (DC offset) near zero"
+          }
+        }
+      }
+    ]
+  }
+}

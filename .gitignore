@@ -1,0 +1,28 @@
+﻿# deps
+node_modules/
+.venv/
+venv/
+env/
+ENV/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# build
+dist/
+build/
+.next/
+out/
+# secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+# os/ide
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.pt
+*.pth
+checkpoints/
